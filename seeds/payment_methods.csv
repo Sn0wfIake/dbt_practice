@@ -1,0 +1,5 @@
+method,method_name,is_offline
+card,Credit card,0
+paypal,PayPal,0
+transfer,Bank transfer,1
+gift_card,Gift card,0
