@@ -1,0 +1,11 @@
+
+sources:
+  - name: cafetal
+    database: cafetal
+    schema: raw
+    tables:
+      - name: orders
+      - name: payments
+      - name: customers
+      - name: products
+      - name: order_items
